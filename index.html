@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Text Improver</title>
+</head>
+<body>
+
+  <h2>AI Text Improver</h2>
+
+  <textarea id="inputText" rows="5" cols="40" placeholder="Enter your text here"></textarea><br><br>
+
+  <button onclick="improveText()">Improve Text</button>
+
+  <h3>Improved Text:</h3>
+  <p id="outputText"></p>
+
+  <script>
+    function improveText() {
+  let text = document.getElementById("inputText").value;
+
+
+
+
+
+
+
+
+
+
+
+  
+  // Simple improvement logic
+  let improved = text
+    .replace(/nmae/gi, "name")
+    .replace(/teh/gi, "the")
+    .replace(/recieve/gi, "receive")
+    .replace(/adress/gi, "address");
+
+  document.getElementById("outputText").innerText =
+    "Improved Version: " + improved;
+}
+  </script>
+
+</body>
+</html>
